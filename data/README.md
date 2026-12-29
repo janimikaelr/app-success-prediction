@@ -1,0 +1,1 @@
+Put `googleplaystore.csv` and `googleplaystore_user_reviews.csv` in this folder. You can download them from the [Google Play Store Apps dataset on Kaggle](https://www.kaggle.com/datasets/lava18/google-play-store-apps).
